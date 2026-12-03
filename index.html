@@ -1,924 +1,235 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="theme-color" content="#0a0a0f">
     <title>Jasim | Developer Portfolio</title>
-
-    <!-- Bootstrap 5.3.8 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-
-    <!-- Custom CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <ul class="navbar-nav ms-auto">
-
-    <li class="nav-item">
-        <a class="nav-link active" href="#home">Home</a>
-    </li>
-
-    <li class="nav-item">
-        <a class="nav-link" href="#about">About</a>
-    </li>
-
-    <li class="nav-item">
-        <a class="nav-link" href="#skills">Skills</a>
-    </li>
-
-    <li class="nav-item">
-        <a class="nav-link" href="#education">Education</a>
-    </li>
-
-    <li class="nav-item">
-        <a class="nav-link" href="#projects">Projects</a>
-    </li>
-
-    <li class="nav-item">
-        <a class="nav-link" href="#contact">Contact</a>
-    </li>
-
-    <!-- Theme Toggle -->
-    <li class="nav-item theme-toggle-item">
-    <button id="themeToggle"
-            class="theme-toggle"
-            type="button"
-            aria-label="Toggle theme">
-
-        <i class="bi bi-sun-fill" id="themeIcon"></i>
-
-    </button>
-    </li>
-
-</ul>
-
-
-    <!-- ================= HERO ================= -->
-
-    <section class="hero" id="home">
-
-        <div class="container">
-
-            <div class="row align-items-center min-vh-100">
-
-                <!-- LEFT SIDE -->
-
-                <div class="col-lg-7 hero-content">
-
-                    <p class="hero-small">
-                        HELLO, I'M
-                    </p>
-
-                    <h1>
-                        MUHAMMED <span>JASIM P</span>
-                    </h1>
-
-                    <h2>
-                        Diploma in Computer Engineering Graduate
-                    </h2>
-
-                    <p class="hero-description">
-                        Web Developer
-                        <span>•</span>
-                        Python Full Stack Developer
-                    </p>
-
-                    <div class="hero-buttons">
-
-                        <a href="#projects" class="btn btn-primary-custom">
-                            My Works
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-
-                        <a href="Muhammed Jasim Resume.pdf"
-                            class="btn btn-outline-custom"
-                            download>
-                            Download CV
-                            <i class="bi bi-download"></i>
-                        </a>
-
-                    </div>
-
-                    <!-- SOCIAL ICONS -->
-
-                    <div class="social-icons">
-
-                        <a href="https://github.com/muhammed-jasim-code" target="_blank" rel="noopener noreferrer">
-                            <i class="bi bi-github"></i>
-                        </a>
-
-                        <a href="https://www.linkedin.com/in/muhammed-jasim-p-636202379" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
-                            <i class="bi bi-linkedin"></i>
-                        </a>
-
-                        <a href="https://www.instagram.com/_jaaasim__/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile">
-                            <i class="bi bi-instagram"></i>
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <!-- RIGHT SIDE -->
-
-                <div class="col-lg-5">
-
-                    <div class="profile-container">
-
-                        <div class="profile-circle">
-
-                            <!-- Replace profile.jpg with your photo -->
-
-                            <img src="Images\Profile.jpg"
-                                alt="Muhammed Jasim P">
-
-                        </div>
-
-                        <div class="profile-decoration decoration-1"></div>
-                        <div class="profile-decoration decoration-2"></div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= ABOUT ================= -->
-
-    <section id="about" class="section-padding">
-
-        <div class="container">
-
-            <div class="section-title">
-                <p>ABOUT ME</p>
-                <h2>Who I Am</h2>
-            </div>
-
-            <div class="row">
-
-                
-            <div class="col-lg-8 mx-auto">
-
-                <p class="about-text">
-                    I am a <b>Diploma in Computer Engineering</b> graduate with a strong interest in
-                    <b>Web Development, Python Programming and Technology.</b>
-                    I have completed a <b>Python FullStack Development</b> course, where I developed practical knowledge of <b>HTML,CSS,Bootstrap,TailwindCSS,JQuery,Python,MySQL,Django,MongoDB,PostgreSQL.</b>
-
-                    I have also completed the <b>NEBOSH International General Certificate (IGC)</b>,
-                    which has helped me develop a strong understanding of <b>Occupational Health
-                    and Safety principles, Risk assessment, Hazard identification, and
-                    workplace safety practices.</b>
-
-                    I enjoy developing responsive and user-friendly web applications, 
-                    exploring new technologies, and applying my programming and technical knowledge to real-world challenges.
-                    I am eager to continuously improve my skills, expand my knowledge,
-                    and contribute effectively to a professional environment.
-
-                </p>
-
-            </div>
-
-
-
-            </div>
-
-        </div>
-
-    </section>
-
-
- <!-- ================= SKILLS ================= -->
-
-<section id="skills" class="section-padding skills-section">
-
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
     <div class="container">
-
-        <div class="section-title">
-            <p>MY SKILLS</p>
-            <h2>Technologies I Work With</h2>
+        <a class="navbar-brand" href="#home">JASIM</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNavbar"
+            aria-controls="portfolioNavbar" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="portfolioNavbar">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                <li class="nav-item theme-toggle-item">
+                    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle theme">
+                        <i class="bi bi-sun-fill" id="themeIcon"></i>
+                    </button>
+                </li>
+            </ul>
         </div>
-
-        <div class="row g-4">
-
-            <!-- HTML & CSS -->
-            <div class="col-md-6 col-lg-3">
-                <div class="skill-card">
-                    <i class="bi bi-code-slash"></i>
-                    <h3>HTML & CSS</h3>
-                    <p>Responsive and modern web interfaces.</p>
-                </div>
-            </div>
-
-            <!-- Bootstrap -->
-            <div class="col-md-6 col-lg-3">
-                <div class="skill-card">
-                    <i class="bi bi-bootstrap"></i>
-                    <h3>Bootstrap</h3>
-                    <p>Responsive layouts and UI components.</p>
-                </div>
-            </div>
-
-            <!-- jQuery -->
-            <div class="col-md-6 col-lg-3">
-                <div class="skill-card">
-                    <i class="bi bi-filetype-js"></i>
-                    <h3>JQuery</h3>
-                    <p>Interactive web pages and dynamic features.</p>
-                </div>
-            </div>
-
-            <!-- Python -->
-            <div class="col-md-6 col-lg-3">
-                <div class="skill-card">
-                    <i class="bi bi-filetype-py"></i>
-                    <h3>Python</h3>
-                    <p>Programming and problem solving.</p>
-                </div>
-            </div>
-
-            <!-- Django -->
-            <div class="col-md-6 col-lg-3">
-                <div class="skill-card">
-                    <i class="bi bi-globe"></i>
-                    <h3>Django</h3>
-                    <p>Backend development and web applications.</p>
-                </div>
-            </div>
-
-            <!-- MySQL -->
-            <div class="col-md-6 col-lg-3">
-                <div class="skill-card">
-                    <i class="bi bi-database"></i>
-                        <h3>MySQL</h3>
-                        <p>Relational database management and SQL queries.</p>
-                </div>
-            </div>
-
-            <!-- PostgreSQL -->
-            <div class="col-md-6 col-lg-3">
-                <div class="skill-card">
-                    <i class="bi bi-database"></i>
-                    <h3>PostgreSQL</h3>
-                    <p>Relational database management and data handling.</p>
-                </div>
-            </div>
-
-            <!-- MongoDB -->
-            <div class="col-md-6 col-lg-3">
-                <div class="skill-card">
-                    <i class="bi bi-database"></i>
-                    <h3>MongoDB</h3>
-                <p>NoSQL database and document-based data storage.</p>
-            </div>
-            </div>
-
-
-            <!-- Tailwind CSS -->
-            <div class="col-md-6 col-lg-3">
-                <div class="skill-card">
-                    <i class="bi bi-wind"></i>
-                    <h3>Tailwind CSS</h3>
-                    <p>Utility-first styling and modern UI design.</p>
-                </div>
-            </div>
-
-        </div>
-
     </div>
+</nav>
 
-</section>
-
-
-
-
-    <!-- ================= EDUCATION ================= -->
-
-<section id="education" class="education-section">
-
+<!-- HERO -->
+<section class="hero" id="home">
     <div class="container">
-
-        <div class="education-heading text-center">
-
-            <h2>Education & Path</h2>
-
-            <p>
-                My academic background, professional courses and career path.
-            </p>
-
-        </div>
-
-
-        <div class="row align-items-start education-content">
-
-            <!-- ================= EDUCATION TIMELINE ================= -->
-
-            <div class="col-lg-7">
-
-                <div class="education-timeline">
-
-
-                    <!-- EDUCATION 1 -->
-
-                    <div class="education-item">
-
-                        <div class="timeline-dot"></div>
-
-                        <div class="education-year">
-                            2026
-                        </div>
-
-                        <h3>
-                            Diploma in Computer Engineering
-                        </h3>
-
-                        <p class="education-place">
-                            Kerala Government Polytechnic College, Kozhikkode, Westhill
-                        </p>
-
-                    </div>
-
-
-                    <!-- EDUCATION 2 -->
-
-                    <div class="education-item">
-
-                        <div class="timeline-dot"></div>
-
-                        <div class="education-year">
-                            2026
-                        </div>
-
-                        <h3>
-                            NEBOSH International General Certificate (IGC)
-                        </h3>
-
-                        <p class="education-place">
-                            Inspirit Safety Solutions, Kozhikkode
-                        </p>
-
-                    </div>
-
-
-                    <!-- EDUCATION 3 -->
-
-                    <div class="education-item">
-
-                        <div class="timeline-dot"></div>
-
-                        <div class="education-year">
-                            2026
-                        </div>
-
-                        <h3>
-                            Python Full Stack Developer
-                        </h3>
-
-                        <p class="education-place">
-                            Sinet Education, Perinthalmanna
-                        </p>
-
-                    </div>
-
-
+        <div class="row align-items-center min-vh-100 hero-row">
+            <div class="col-lg-7 hero-content">
+                <p class="hero-small">HELLO, I'M</p>
+                <h1>MUHAMMED <span>JASIM P</span></h1>
+                <h2>Diploma in Computer Engineering Graduate</h2>
+                <p class="hero-description">Web Developer <span>•</span> Python Full Stack Developer</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary-custom">My Works <i class="bi bi-arrow-right"></i></a>
+                    <a href="Muhammed Jasim Resume.pdf" class="btn btn-outline-custom" download>Download CV <i class="bi bi-download"></i></a>
                 </div>
-
+                <div class="social-icons">
+                    <a href="https://github.com/muhammed-jasim-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                    <a href="https://www.linkedin.com/in/muhammed-jasim-p/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://www.instagram.com/_jaaasim__/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                </div>
             </div>
-
-
-            <!-- ================= RIGHT SIDE ================= -->
-
             <div class="col-lg-5">
-
-                <!-- LANGUAGES -->
-
-                <div class="languages-card">
-
-                    <div class="languages-heading">
-
-                        <div class="languages-icon">
-                            <i class="bi bi-translate"></i>
-                        </div>
-
-                        <h3>
-                            Languages
-                        </h3>
-
-                    </div>
-
-
-                    <div class="language-list">
-
-                        <span>Malayalam</span>
-                        <span>English</span>
-                        <span>Arabic</span>
-
-                    </div>
-
+                <div class="profile-container">
+                    <div class="profile-circle"><img src="Images/Profile.jpg" alt="Muhammed Jasim P"></div>
+                    <div class="profile-decoration decoration-1"></div>
+                    <div class="profile-decoration decoration-2"></div>
                 </div>
-
-
-                <!-- CAREER PATH -->
-
-                <div class="path-card">
-
-                    <div class="path-icon">
-                        <i class="bi bi-briefcase"></i>
-                    </div>
-
-                    <div>
-
-                        <h3>
-                            Career Path
-                        </h3>
-
-                        <p>
-                            Diploma in Computer Engineering
-                            <span>→</span>
-                            Web Development
-                            <span>→</span>
-                            Python Full Stack Developer
-                            
-                            
-                        </p>
-
-                    </div>
-
-                </div>
-
             </div>
-
         </div>
-
     </div>
-
 </section>
 
-
-    <!-- ================= PROJECTS ================= -->
-
-    <section id="projects" class="section-padding">
-
-        <div class="container">
-
-            <div class="section-title">
-                <p>MY WORK</p>
-                <h2>Featured Projects</h2>
-            </div>
-
-            <div class="row g-4">
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="project-card">
-
-                        <div class="project-image">
-                            <img src="Images/fujitec.png" alt="Fujitec Website Clone">
-                        </div>
-
-                        <h3>Fujitec Website Clone</h3>
-
-                        <p>
-                            A responsive recreation of the Fujitec website,
-                            built to practice frontend development,
-                            responsive design, and modern UI implementation using tools like
-                            HTML,CSS,Bootstrap.
-                        </p>
-
-                        <a href="https://muhammed-jasim-code.github.io/Fujitec-Demo/">
-                            View Project
-                            <i class="bi bi-arrow-right"></i>
-                            
-                        </a>
-
-                        <a href="https://github.com/muhammed-jasim-code/Fujitec-Demo"
-                           target="_blank" rel="noopener noreferrer">
-                           Repository
-                            <i class="bi bi-github"></i>
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="project-card">
-
-                        <div class="project-image">
-                            <img src="Images/Sinet.png" alt="Sinet Website Clone">
-                        </div>
-
-                        <h3>SINET Website Clone</h3>
-
-                        <p>
-                            A responsive recreation of the SINET website, focusing on
-                            website structure, responsive layouts,and modern frontend 
-                            design techniques.
-                        </p>
-
-                        <a href="https://muhammed-jasim-code.github.io/Sinet-Demo/">
-                            View Project
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-
-                        <a href="https://github.com/muhammed-jasim-code/Sinet-Demo"
-                           target="_blank" rel="noopener noreferrer">
-                           Repository
-                            <i class="bi bi-github"></i>
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="project-card">
-
-                        <div class="project-image">
-                            <img src="Images/Family.png" alt="Family Website Clone">
-                        </div>
-
-                        <h3> Family Wedding Center Clone</h3>
-
-                        <p>
-                            A responsive recreation of the Family Wedding Center website,
-                            focusing on responsive layouts, Bootstrap components, and
-                            modern frontend design.
-                        </p>
-
-                        <a href="https://muhammed-jasim-code.github.io/Family-Demo/">
-                            View Project
-                            <i class="bi bi-arrow-right"></i>
-                        
-                        </a>
-
-                        <a href="https://github.com/muhammed-jasim-code/Family-Demo"
-                           target="_blank" rel="noopener noreferrer">
-                           Repository
-                            <i class="bi bi-github"></i>
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="project-card">
-
-                        <div class="project-image">
-                            <img src="Images/MYG.png" alt="MYG Website Clone">
-                        </div>
-
-                        <h3>MYG Website Clone</h3>
-
-                        <p>
-                            A responsive recreation of the MYG website, focusing on responsive
-                            layouts, Bootstrap components, and modern frontend design.
-                        </p>
-
-                        <a href="https://muhammed-jasim-code.github.io/myg-Demo/">
-                            View Project
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-
-                        <a href="https://github.com/muhammed-jasim-code/myg-Demo"
-                           target="_blank" rel="noopener noreferrer">
-                           Repository
-                            <i class="bi bi-github"></i>
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-                        
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-<!-- ================= CONTACT ================= -->
-
-<section id="contact" class="contact-section">
-
+<!-- ABOUT -->
+<section id="about" class="section-padding">
     <div class="container">
-
-        <!-- CONTACT HEADING -->
-
-        <div class="contact-heading text-center">
-
-            <h2>Get In Touch</h2>
-
-            <p>
-                Have a question or want to work together? I'd love to hear from you.
+        <div class="section-title"><p>ABOUT ME</p><h2>Who I Am</h2></div>
+        <div class="row"><div class="col-lg-8 mx-auto">
+            <p class="about-text">
+                I am a <b>Diploma in Computer Engineering</b> graduate with a strong interest in
+                <b>Web Development, Python Programming and Technology.</b>
+                I have completed a <b>Python FullStack Development</b> course, where I developed practical knowledge of
+                <b>HTML, CSS, Bootstrap, Tailwind CSS, jQuery, Python, MySQL, Django, MongoDB and PostgreSQL.</b>
+                I have also completed the <b>NEBOSH International General Certificate (IGC)</b>,
+                which has helped me develop a strong understanding of <b>Occupational Health and Safety principles,
+                Risk assessment, Hazard identification, and workplace safety practices.</b>
+                I enjoy developing responsive and user-friendly web applications, exploring new technologies,
+                and applying my programming and technical knowledge to real-world challenges.
+                I am eager to continuously improve my skills, expand my knowledge, and contribute effectively
+                to a professional environment.
             </p>
-
-        </div>
-
-
-        <div class="row contact-content align-items-start">
-
-
-            <!-- ================= LEFT SIDE ================= -->
-
-            <div class="col-lg-6">
-
-                <div class="contact-intro">
-
-                    <p>
-                        Prefer email? Reach out directly or use the form —
-                        I'd be happy to hear from you and discuss opportunities,
-                        projects, or collaborations.
-                    </p>
-
-                </div>
-
-
-                <!-- LOCATION -->
-
-                <div class="contact-card">
-
-                    <div class="contact-icon">
-                        <i class="bi bi-geo-alt"></i>
-                    </div>
-
-                    <div>
-
-                        <span>Location</span>
-
-                        <h3>
-                            Malappuram, Kerala
-                        </h3>
-
-                    </div>
-
-                </div>
-
-
-                <!-- EMAIL -->
-
-                <div class="contact-card">
-
-                <div class="contact-icon">
-                    <i class="bi bi-envelope"></i>
-                </div>
-
-                <div>
-
-                <span>Email</span>
-
-                    <h3>
-                        <a href="mailto:muhammedjasim083@gmail.com">
-                            muhammedjasim083@gmail.com
-                        </a>
-                    </h3>
-
-                </div>
-
-                </div>
-
-
-                <!-- PHONE -->
-
-                <div class="contact-card">
-
-                 <div class="contact-icon">
-                    <i class="bi bi-telephone"></i>
-                </div>
-
-                <div>
-
-                    <span>Phone</span>
-
-                        <h3>
-                            <a href="tel:+919633982025">
-                            +91 9633982025
-                        </a>
-                        </h3>
-
-                </div>
-
-                </div>
-
-
-                <!-- SOCIAL MEDIA -->
-
-                <div class="contact-social">
-
-                    <a href="https://github.com/muhammed-jasim-code"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="GitHub">
-
-                        <i class="bi bi-github"></i>
-
-                    </a>
-
-
-                    <a href="https://www.linkedin.com/in/muhammed-jasim-p-636202379"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="LinkedIn">
-
-                        <i class="bi bi-linkedin"></i>
-
-                    </a>
-
-
-                    <a href="https://www.instagram.com/_jaaasim__/"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Instagram">
-
-                        <i class="bi bi-instagram"></i>
-
-                    </a>
-
-                </div>
-
-            </div>
-
-
-          <!-- ================= RIGHT SIDE ================= -->
-
-<div class="col-lg-6">
-
-    <div class="contact-form-box">
-
-        <form id="contactForm">
-
-            <!-- NAME -->
-
-            <div class="mb-4">
-
-                <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    class="form-control"
-                    placeholder="Your Name"
-                    required>
-
-            </div>
-
-
-            <!-- EMAIL -->
-
-            <div class="mb-4">
-
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    class="form-control"
-                    placeholder="Your Email"
-                    required>
-
-            </div>
-
-
-            <!-- MESSAGE -->
-
-            <div class="mb-4">
-
-                <textarea
-                    id="message"
-                    name="message"
-                    class="form-control"
-                    rows="6"
-                    placeholder="Your Message"
-                    required></textarea>
-
-            </div>
-
-
-            <!-- SEND BUTTON -->
-
-            <button
-                type="submit"
-                class="send-message-btn">
-
-                <i class="bi bi-send"></i>
-
-                Send Message
-
-            </button>
-
-        </form>
-
+        </div></div>
     </div>
+</section>
 
-</div>
+<!-- SKILLS -->
+<section id="skills" class="section-padding skills-section">
+    <div class="container">
+        <div class="section-title"><p>MY SKILLS</p><h2>Technologies I Work With</h2></div>
+        <div class="row g-4">
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3"><div class="skill-card"><i class="bi bi-code-slash"></i><h3>HTML &amp; CSS</h3><p>Responsive and modern web interfaces.</p></div></div>
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3"><div class="skill-card"><i class="bi bi-bootstrap"></i><h3>Bootstrap</h3><p>Responsive layouts and UI components.</p></div></div>
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3"><div class="skill-card"><i class="bi bi-filetype-js"></i><h3>jQuery</h3><p>Interactive web pages and dynamic features.</p></div></div>
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3"><div class="skill-card"><i class="bi bi-filetype-py"></i><h3>Python</h3><p>Programming and problem solving.</p></div></div>
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3"><div class="skill-card"><i class="bi bi-globe"></i><h3>Django</h3><p>Backend development and web applications.</p></div></div>
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3"><div class="skill-card"><i class="bi bi-database"></i><h3>MySQL</h3><p>Relational database management and SQL queries.</p></div></div>
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3"><div class="skill-card"><i class="bi bi-database"></i><h3>PostgreSQL</h3><p>Relational database management and data handling.</p></div></div>
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3"><div class="skill-card"><i class="bi bi-database"></i><h3>MongoDB</h3><p>NoSQL database and document-based data storage.</p></div></div>
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3"><div class="skill-card"><i class="bi bi-wind"></i><h3>Tailwind CSS</h3><p>Utility-first styling and modern UI design.</p></div></div>
+        </div>
+    </div>
+</section>
 
+<!-- EDUCATION -->
+<section id="education" class="education-section">
+    <div class="container">
+        <div class="education-heading text-center">
+            <h2>Education &amp; Path</h2>
+            <p>My academic background, professional courses and career path.</p>
+        </div>
+        <div class="row g-4 align-items-start education-content">
+            <div class="col-lg-7">
+                <div class="education-timeline">
+                    <div class="education-item"><div class="timeline-dot"></div><div class="education-year">2026</div><h3>Diploma in Computer Engineering</h3><p class="education-place">Kerala Government Polytechnic College, Kozhikkode, Westhill</p></div>
+                    <div class="education-item"><div class="timeline-dot"></div><div class="education-year">2026</div><h3>NEBOSH International General Certificate (IGC)</h3><p class="education-place">Inspirit Safety Solutions, Kozhikkode</p></div>
+                    <div class="education-item"><div class="timeline-dot"></div><div class="education-year">2026</div><h3>Python Full Stack Developer</h3><p class="education-place">Sinet Education, Perinthalmanna</p></div>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="languages-card">
+                    <div class="languages-heading"><div class="languages-icon"><i class="bi bi-translate"></i></div><h3>Languages</h3></div>
+                    <div class="language-list"><span>Malayalam</span><span>English</span><span>Arabic</span></div>
+                </div>
+                <div class="path-card">
+                    <div class="path-icon"><i class="bi bi-briefcase"></i></div>
+                    <div><h3>Career Path</h3><p>Diploma in Computer Engineering <span>→</span> Web Development <span>→</span> Python Full Stack Developer</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
-    <!-- ================= FOOTER ================= -->
+<!-- PROJECTS -->
+<section id="projects" class="section-padding">
+    <div class="container">
+        <div class="section-title"><p>MY WORK</p><h2>Featured Projects</h2></div>
+        <div class="row g-4">
+            <div class="col-12 col-md-6 col-xl-4"><div class="project-card">
+                <div class="project-image"><img src="Images/fujitec.png" alt="Fujitec Website Clone"></div>
+                <h3>Fujitec Website Clone</h3><p>A responsive recreation of the Fujitec website, built to practice frontend development, responsive design, and modern UI implementation using HTML, CSS and Bootstrap.</p>
+                <div class="project-links"><a href="https://muhammed-jasim-code.github.io/Fujitec-Demo/" target="_blank" rel="noopener noreferrer">View Project <i class="bi bi-arrow-right"></i></a><a href="https://github.com/muhammed-jasim-code/Fujitec-Demo" target="_blank" rel="noopener noreferrer">Repository <i class="bi bi-github"></i></a></div>
+            </div></div>
+            <div class="col-12 col-md-6 col-xl-4"><div class="project-card">
+                <div class="project-image"><img src="Images/Sinet.png" alt="Sinet Website Clone"></div>
+                <h3>SINET Website Clone</h3><p>A responsive recreation of the SINET website, focusing on website structure, responsive layouts, and modern frontend design techniques.</p>
+                <div class="project-links"><a href="https://muhammed-jasim-code.github.io/Sinet-Demo/" target="_blank" rel="noopener noreferrer">View Project <i class="bi bi-arrow-right"></i></a><a href="https://github.com/muhammed-jasim-code/Sinet-Demo" target="_blank" rel="noopener noreferrer">Repository <i class="bi bi-github"></i></a></div>
+            </div></div>
+            <div class="col-12 col-md-6 col-xl-4"><div class="project-card">
+                <div class="project-image"><img src="Images/Family.png" alt="Family Wedding Center Website Clone"></div>
+                <h3>Family Wedding Center Clone</h3><p>A responsive recreation of the Family Wedding Center website, focusing on responsive layouts, Bootstrap components, and modern frontend design.</p>
+                <div class="project-links"><a href="https://muhammed-jasim-code.github.io/Family-Demo/" target="_blank" rel="noopener noreferrer">View Project <i class="bi bi-arrow-right"></i></a><a href="https://github.com/muhammed-jasim-code/Family-Demo" target="_blank" rel="noopener noreferrer">Repository <i class="bi bi-github"></i></a></div>
+            </div></div>
+            <div class="col-12 col-md-6 col-xl-4"><div class="project-card">
+                <div class="project-image"><img src="Images/MYG.png" alt="MYG Website Clone"></div>
+                <h3>MYG Website Clone</h3><p>A responsive recreation of the MYG website, focusing on responsive layouts, Bootstrap components, and modern frontend design.</p>
+                <div class="project-links"><a href="https://muhammed-jasim-code.github.io/myg-Demo/" target="_blank" rel="noopener noreferrer">View Project <i class="bi bi-arrow-right"></i></a><a href="https://github.com/muhammed-jasim-code/myg-Demo" target="_blank" rel="noopener noreferrer">Repository <i class="bi bi-github"></i></a></div>
+            </div></div>
+        </div>
+    </div>
+</section>
 
-    <footer>
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+    <div class="container">
+        <div class="contact-heading text-center"><h2>Get In Touch</h2><p>Have a question or want to work together? I'd love to hear from you.</p></div>
+        <div class="row contact-content g-4 align-items-start">
+            <div class="col-lg-6">
+                <div class="contact-intro"><p>Prefer email? Reach out directly or use the form — I'd be happy to hear from you and discuss opportunities, projects, or collaborations.</p></div>
+                <div class="contact-card"><div class="contact-icon"><i class="bi bi-geo-alt"></i></div><div><span>Location</span><h3>Malappuram, Kerala</h3></div></div>
+                <div class="contact-card"><div class="contact-icon"><i class="bi bi-envelope"></i></div><div><span>Email</span><h3><a href="mailto:muhammedjasim083@gmail.com">muhammedjasim083@gmail.com</a></h3></div></div>
+                <div class="contact-card"><div class="contact-icon"><i class="bi bi-telephone"></i></div><div><span>Phone</span><h3><a href="tel:+919633982025">+91 9633982025</a></h3></div></div>
+                <div class="contact-social">
+                    <a href="https://github.com/muhammed-jasim-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                    <a href="https://www.linkedin.com/in/muhammed-jasim-p/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://www.instagram.com/_jaaasim__/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="contact-form-box">
+                    <form id="contactForm">
+                        <div class="mb-4"><input type="text" id="name" name="name" class="form-control" placeholder="Your Name" autocomplete="name" required></div>
+                        <div class="mb-4"><input type="email" id="email" name="email" class="form-control" placeholder="Your Email" autocomplete="email" required></div>
+                        <div class="mb-4"><textarea id="message" name="message" class="form-control" rows="6" placeholder="Your Message" required></textarea></div>
+                        <button type="submit" class="send-message-btn"><i class="bi bi-send"></i> Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
-        <p>
-            © 2026 <strong>JASIM</strong>. All Rights Reserved.
-        </p>
+<footer><p>© 2026 <strong>JASIM</strong>. All Rights Reserved.</p></footer>
 
-    </footer>
-
-
-    <!-- Bootstrap JS -->
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-
-    <script>
-
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script>
     const themeToggle = document.getElementById("themeToggle");
     const themeIcon = document.getElementById("themeIcon");
 
     themeToggle.addEventListener("click", function () {
-
         document.body.classList.toggle("light-theme");
-
-        if (document.body.classList.contains("light-theme")) {
-
-            themeIcon.classList.remove("bi-sun-fill");
-            themeIcon.classList.add("bi-moon-fill");
-
-        } else {
-
-            themeIcon.classList.remove("bi-moon-fill");
-            themeIcon.classList.add("bi-sun-fill");
-
-        }
-
+        const isLight = document.body.classList.contains("light-theme");
+        themeIcon.classList.toggle("bi-sun-fill", !isLight);
+        themeIcon.classList.toggle("bi-moon-fill", isLight);
     });
 
+    document.querySelectorAll(".navbar .nav-link").forEach(link => {
+        link.addEventListener("click", () => {
+            const menu = document.getElementById("portfolioNavbar");
+            if (window.innerWidth < 992 && menu.classList.contains("show")) {
+                bootstrap.Collapse.getOrCreateInstance(menu).hide();
+            }
+        });
+    });
 
-
-   
-
-document.getElementById("contactForm").addEventListener("submit", function(event) {
-
-    event.preventDefault();
-
-    // Get form values
-    const name = document.getElementById("name").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const message = document.getElementById("message").value.trim();
-
-
-    // Gmail subject
-    const subject = "Portfolio Contact - " + name;
-
-
-    // Gmail message body
-    const body =
-        "Hello Muhammed Jasim,\n\n" +
-        "You have received a new message from your portfolio website.\n\n" +
-        "Name: " + name + "\n" +
-        "Email: " + email + "\n\n" +
-        "Message:\n" +
-        message;
-
-
-    // Gmail Compose URL
-    const gmailURL =
-        "https://mail.google.com/mail/?view=cm&fs=1" +
-        "&to=muhammedjasim083@gmail.com" +
-        "&su=" + encodeURIComponent(subject) +
-        "&body=" + encodeURIComponent(body);
-
-
-    // Open Gmail compose
-    window.open(gmailURL, "_blank");
-
-});
-
-
-
+    document.getElementById("contactForm").addEventListener("submit", function (event) {
+        event.preventDefault();
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
+        const subject = "Portfolio Contact - " + name;
+        const body = "Hello Muhammed Jasim,\n\nYou have received a new message from your portfolio website.\n\n" +
+            "Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message;
+        const gmailURL = "https://mail.google.com/mail/?view=cm&fs=1&to=muhammedjasim083@gmail.com" +
+            "&su=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+        window.open(gmailURL, "_blank", "noopener");
+    });
 </script>
-
 </body>
-
 </html>
